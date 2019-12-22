@@ -7,7 +7,7 @@
   - "ProxyEnable"
 
 ### Build instructions
-- [Inno Setup](https://jrsoftware.org/isdl.php) is used as installer, install it :).
+- [Inno Setup](https://jrsoftware.org/isdl.php) is used as installer, install it in user mode.
 - If you do not want to build installer in release, remove post build script.
   
   Post-build script doesnt apply to debug.
