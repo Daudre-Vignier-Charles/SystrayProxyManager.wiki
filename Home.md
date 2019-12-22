@@ -5,3 +5,9 @@
   "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\"
   - "ProxyServer"
   - "ProxyEnable"
+
+### Build instructions
+- [Inno Setup](https://jrsoftware.org/isdl.php) is used as installer, install it :).
+- If you do not want to build installer in release, remove post build script.
+  
+  Post-build script doesnt apply to debug.
